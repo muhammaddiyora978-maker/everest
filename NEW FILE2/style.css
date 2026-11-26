@@ -1,0 +1,124 @@
+
+.tugmalar{
+    display: flex;
+    justify-content: space-between;
+}
+.text{
+    margin-right: 200px;
+}
+body{
+    font-family: sans-serif;
+    align-items: center;
+    margin-top: 50px;
+    text-align: center;
+}
+
+
+
+.viewport{
+    overflow: hidden;
+    width: 900px;
+}
+.track{
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease;
+    align-items: center;
+    
+}
+.track img{
+    width: 300px;
+    flex-shrink: 0;
+    border-radius: 12px;
+}
+.dots-container{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+.nuqta{
+    width: 8px;
+    height: 8px;
+    background: gray;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.nuqta.active{
+    background: black;
+    width: 10px;
+    height: 10px;
+}
+.kattadiv{
+    display: flex;
+    justify-content: space-around;
+}
+.img7{
+    width: 125px;
+    height: 125px;
+}
+.img8{
+    width: 125px;
+    height: 125px;
+}
+.telefonlar{
+    display: flex;
+    justify-content: space-around;
+}
+.img9{
+    width: 125px;
+    height: 125px;
+}
+.img10{
+    width: 125px;
+    height: 125px;
+}
+.hidden{
+    display: none;
+}
+.viewAll{
+    border-radius: 20px;
+    background-color: aquamarine;
+}
+.hideAll{
+    border-radius: 20px;
+    background-color: aquamarine;
+}
+.carousel{
+    position: relative;
+    width: 1600px;
+    height: 450px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slider{
+    width: 100%;
+    height: 100%;
+    margin-right: 400px;
+}
+.slide{
+    width: 100%;
+    height: 100%;
+    display: none;
+    object-fit: cover;
+}
+.slide.active{
+    display: block;
+}
+.prev, .next{
+    position: absolute;
+    transform: translateY(-50%);
+    top: 50%;
+    background: black;
+    color: white;
+    padding: 10px 15px;
+    
+}
+.next{
+    right: 10px;
+}
+.prev{
+    left: 10px;
+}
+
